@@ -1,0 +1,11 @@
+Breakfast,Eggs,200
+Lunch,Veal,500
+Dinner,Burger,1000
+Treat,Ice Cream,800
+Breakfast,Hot Dog,400
+Breakfast,Yogurt,100
+Breakfast,Cream,700
+Lunch,Salad,200
+Lunch,Humus,400
+Dinner,Double Burger,6000
+Dinner,Donner,1000
